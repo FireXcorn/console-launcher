@@ -14,7 +14,7 @@
 | ![3DS : Pokémon Argent SoulSilver](docs/captures/3ds.jpg) **3DS** | ![Wii : Zelda Twilight Princess](docs/captures/wii.jpg) **Wii** |
 | ![Dreamcast : NBA 2K](docs/captures/dreamcast.jpg) **Dreamcast** | ![Xbox Series X](docs/captures/xbox.jpg) **Xbox Series X** |
 | ![Xbox 360](docs/captures/xbox360.jpg) **Xbox 360** | ![PS4](docs/captures/ps4.jpg) **PS4** |
-| ![GameCube](docs/captures/gamecube.jpg) **GameCube** | ![Super Nintendo](docs/captures/snes.jpg) **Super Nintendo** |
+
 
 ## Télécharger
 
@@ -24,6 +24,3 @@ Décompresse l'archive, puis lance **`Console Launcher.exe`**. Chaque console a 
 
 > **À savoir.** Console Launcher est un projet indépendant. Il n'est ni affilié ni approuvé par Nintendo, Sony, Microsoft, Sega ou un autre constructeur de consoles, et il ne contient aucun jeu ni fichier de console. Les émulateurs livrés gardent leur propre licence. Les noms de marques appartiennent à leurs propriétaires.
 
-## L'ancien launcher (Switch 2 seule)
-
-Ce dépôt contient le code du premier Console Launcher, qui n'avait que le menu Switch 2. Ses versions sont toujours dans [Releases](https://github.com/FireXcorn/console-launcher/releases) (jusqu'à la v2.3.3), et ses guides sont dans [`docs/`](docs/).
